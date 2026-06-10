@@ -1,0 +1,28 @@
+# Compiled executable
+*.exe
+
+# Compiled object files
+*.o
+*.obj
+
+# Debug symbols
+*.pdb
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+Debug/
+Release/
+x64/
+x32/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
