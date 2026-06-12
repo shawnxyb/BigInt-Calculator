@@ -77,7 +77,7 @@ make
 如果不用 Makefile，也可以直接编译：
 
 ```bash
-g++ -std=c++11 -O2 main.cpp BigInt.cpp FFT.cpp DoubleStackEvaluator.cpp RPNEvaluator.cpp -o calculator
+g++ -std=c++11 -O2 main.cpp BigInt.cpp FFT.cpp DoubleStackEvaluator.cpp RPNEvaluator.cpp ExpressionUtils.cpp -o calculator
 ```
 
 ## 六、运行示例
@@ -89,7 +89,7 @@ Input test to run tests, q to quit.
 >>> 12345678901234567890 * 98765432109876543210
 1219326311370217952237463801111263526900
 >>> (12345 + 67890) * 99999
-8023429765
+8023419765
 >>> 100 / -3
 -33
 >>> q
